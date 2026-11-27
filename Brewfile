@@ -1,4 +1,5 @@
 brew "colima"
+brew "container"
 brew "coreutils"
 brew "curl"
 brew "docker"
