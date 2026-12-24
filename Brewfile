@@ -13,6 +13,7 @@ brew "grep"
 brew "imagemagick"
 brew "pkgconf"
 brew "webp"
+brew "ykman"
 
 cask "1password-cli"
 cask "ghostty"
