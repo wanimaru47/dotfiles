@@ -1,3 +1,4 @@
+brew "cloudflare-cli"
 brew "colima"
 brew "container"
 brew "coreutils"
